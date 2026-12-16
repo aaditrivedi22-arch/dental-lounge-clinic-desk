@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "dental-lounge-clinic-desk",
+  "pages_build_output_dir": "./public",
+  "compatibility_date": "2026-12-16",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "dental-lounge-desk",
+      "database_id": "5d910caf-627f-473e-9f19-1715f1066ee8",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
