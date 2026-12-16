@@ -1,0 +1,17 @@
+{
+  "name": "dental-lounge-clinic-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The Dental Lounge Clinic Desk - clinic management SaaS on Cloudflare Pages and D1",
+  "scripts": {
+    "dev": "wrangler pages dev public --port 8788 --persist-to .wrangler/state",
+    "seed": "node scripts/seed.mjs",
+    "seed:remote": "node scripts/seed.mjs --remote",
+    "seed:file": "node scripts/seed.mjs --file",
+    "deploy": "wrangler pages deploy public --project-name dental-lounge-clinic-desk --branch main"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
